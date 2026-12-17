@@ -17,6 +17,9 @@ For this project we worked on a small dataset found [here](https://drive.google.
 
 \[pan]\[subject]\[id].jpg
 
+
 pan - a number ranging from -90 to +90 in 15 degree intervals indicating the horizontal tilt of the subject featured. Center is represented as +0
+
 subject - the subject depicted in the image. These are meant to align with the classifications used by "Quick, Draw!" but have not been verified. 
+
 id - a semi-random number to differentiate entries. IDs starting with 0 were drawn by Padina, IDs starting with 1 were drawn by Tyler and IDs starting with 3 were drawn by the class.
